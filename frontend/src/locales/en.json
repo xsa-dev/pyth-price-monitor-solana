@@ -1,0 +1,205 @@
+{
+  "translation": {
+    "common": {
+      "loading": "Loading...",
+      "error": "Error",
+      "cancel": "Cancel",
+      "save": "Save",
+      "edit": "Edit",
+      "delete": "Delete",
+      "close": "Close",
+      "confirm": "Confirm",
+      "back": "Back",
+      "next": "Next",
+      "submit": "Submit",
+      "reset": "Reset",
+      "language": "Language",
+      "selected": "Selected"
+    },
+    "header": {
+      "title": "Pyth Price Monitor",
+      "balance": "Balance",
+      "wallet": "Wallet"
+    },
+    "wallet": {
+      "connect": "Connect Wallet",
+      "disconnect": "Disconnect Wallet",
+      "connected": "Connected",
+      "notConnected": "Not Connected",
+      "description": "Real-time price monitoring through Solana",
+      "supportedWallets": "Supported Wallets",
+      "features": "Features",
+      "featureList": {
+        "monitoring": "BTC, ETH, SOL, USDC price monitoring",
+        "alerts": "Alert configuration",
+        "realData": "Real data from Pyth Network",
+        "security": "Solana blockchain security"
+      },
+      "footer": "Runs on Solana Devnet • Anchor Framework 0.31.1",
+      "hideInstructions": "Hide Instructions",
+      "howToInstall": "How to install wallet?",
+      "stepByStep": "Step-by-step instructions",
+      "steps": {
+        "selectWallet": "Choose a wallet from the list below",
+        "visitWebsite": "Go to the official wallet website",
+        "installExtension": "Install the browser extension",
+        "createOrImport": "Create a new wallet or import existing one",
+        "switchToDevnet": "Switch to Solana Devnet",
+        "returnAndConnect": "Return to this page and click \"Connect Wallet\""
+      },
+      "walletDescriptions": {
+        "phantom": "Most popular Solana wallet",
+        "solflare": "Fast and secure wallet",
+        "backpack": "Developer wallet",
+        "glow": "Simple and elegant wallet"
+      },
+      "important": "Important",
+      "devnetWarning": "Make sure your wallet is configured for Solana Devnet for testing.",
+      "instructions": {
+        "title": "Wallet Connection Instructions",
+        "step1": "Install a Solana wallet (Phantom, Solflare, or other)",
+        "step2": "Click the 'Connect Wallet' button",
+        "step3": "Confirm the connection in your wallet",
+        "step4": "Done! Now you can use the application"
+      }
+    },
+    "monitor": {
+      "title": "Monitor Management for {{assetName}}",
+      "configure": "Configure Monitor",
+      "changeSettings": "Change Settings",
+      "toggleStatus": "Toggle Status",
+      "create": "Create Monitor",
+      "update": "Update Settings",
+      "creating": "Creating...",
+      "updating": "Updating...",
+      "active": "Active",
+      "inactive": "Inactive",
+      "status": "Status",
+      "address": "Monitor Address",
+      "monitorActive": "Monitor Active"
+    },
+    "assets": {
+      "selectAsset": "Select Asset for Monitoring",
+      "selectedAsset": "Selected Asset",
+      "name": "Name",
+      "symbol": "Symbol",
+      "pythFeedId": "Pyth Feed ID",
+      "decimals": "Decimals",
+      "decimalsUnit": "places",
+      "solana": "Solana",
+      "bitcoin": "Bitcoin",
+      "ethereum": "Ethereum",
+      "usdCoin": "USD Coin",
+      "binanceCoin": "Binance Coin",
+      "ripple": "Ripple",
+      "cardano": "Cardano",
+      "dogecoin": "Dogecoin",
+      "polygon": "Polygon",
+      "polkadot": "Polkadot",
+      "litecoin": "Litecoin",
+      "avalanche": "Avalanche",
+      "chainlink": "Chainlink",
+      "uniswap": "Uniswap",
+      "cosmos": "Cosmos",
+      "ethereumClassic": "Ethereum Classic",
+      "filecoin": "Filecoin",
+      "nearProtocol": "NEAR Protocol",
+      "algorand": "Algorand",
+      "veChain": "VeChain",
+      "description": "{{symbol}} - {{description}}"
+    },
+    "thresholds": {
+      "title": "Threshold Settings",
+      "high": "High Threshold",
+      "low": "Low Threshold",
+      "enterHighThreshold": "Enter high threshold",
+      "enterLowThreshold": "Enter low threshold",
+      "highDescription": "Alert will trigger when price exceeds this value",
+      "lowDescription": "Alert will trigger when price falls below this value",
+      "currentSettings": "Current Settings",
+      "notSet": "Not set",
+      "applySettings": "Apply Settings",
+      "errors": {
+        "highAboveLow": "High threshold must be above low threshold",
+        "lowBelowHigh": "Low threshold must be below high threshold",
+        "highPositive": "High threshold must be positive",
+        "lowPositive": "Low threshold must be positive"
+      },
+      "info": {
+        "title": "Threshold Information",
+        "setThresholds": "Set thresholds for automatic alerts when prices change",
+        "leaveEmpty": "Leave field empty if you don't want alerts for this threshold",
+        "canChange": "Thresholds can be changed at any time"
+      }
+    },
+    "price": {
+      "currentPrice": "Current Price",
+      "priceChange": "Price Change",
+      "lastUpdate": "Last Update",
+      "noData": "No price data available",
+      "fetching": "Fetching data...",
+      "selectAsset": "Select Asset",
+      "selectAssetDescription": "Select an asset above to display price information",
+      "loadingData": "Loading data...",
+      "loadingDescription": "Getting current price information",
+      "noDataDescription": "Price information for {{assetName}} is not available yet",
+      "monitor": "Price Monitor",
+      "change24h": "24h change",
+      "price": "Price",
+      "confidence": "Confidence",
+      "updated": "Updated",
+      "decimals": "Decimals",
+      "decimalsUnit": "places",
+      "lastUpdate": "Last Update",
+      "dataUpToDate": "Data is up to date"
+    },
+    "monitors": {
+      "existingMonitors": "Existing Monitors",
+      "noMonitors": "No active monitors",
+      "createFirst": "Create your first monitor for price tracking",
+      "yourMonitors": "Your Price Monitors",
+      "monitorInfo": "Monitor Information",
+      "asset": "Asset",
+      "thresholds": "Thresholds",
+      "actions": "Actions",
+      "disable": "Disable",
+      "enable": "Enable",
+      "delete": "Delete",
+      "confirmDelete": "Are you sure you want to delete the monitor for {{asset}}?",
+      "clickForDetails": "Click on a monitor to view details and change settings"
+    },
+    "info": {
+      "aboutProject": "About Project",
+      "technologies": "Technologies",
+      "features": "Features",
+      "techList": {
+        "solana": "Solana Blockchain",
+        "anchor": "Anchor Framework 0.31.1",
+        "pyth": "Pyth Network Oracle",
+        "react": "React + TypeScript"
+      },
+      "featureList": {
+        "realtime": "Real-time price monitoring",
+        "alerts": "Alert configuration",
+        "pdas": "PDA usage",
+        "integration": "Pyth Network integration"
+      }
+    },
+    "errors": {
+      "general": "An error occurred",
+      "network": "Network error",
+      "wallet": "Wallet error",
+      "transaction": "Transaction error",
+      "insufficientBalance": "Insufficient balance",
+      "unknown": "Unknown error"
+    },
+    "success": {
+      "monitorCreated": "Monitor created successfully",
+      "monitorUpdated": "Monitor updated successfully",
+      "monitorToggled": "Monitor status changed",
+      "monitorDisabled": "Monitor disabled successfully",
+      "monitorEnabled": "Monitor enabled successfully",
+      "settingsSaved": "Settings saved"
+    }
+  }
+}

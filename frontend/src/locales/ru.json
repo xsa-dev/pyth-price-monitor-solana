@@ -1,0 +1,205 @@
+{
+  "translation": {
+    "common": {
+      "loading": "Загрузка...",
+      "error": "Ошибка",
+      "cancel": "Отмена",
+      "save": "Сохранить",
+      "edit": "Изменить",
+      "delete": "Удалить",
+      "close": "Закрыть",
+      "confirm": "Подтвердить",
+      "back": "Назад",
+      "next": "Далее",
+      "submit": "Отправить",
+      "reset": "Сбросить",
+      "language": "Язык",
+      "selected": "Выбрано"
+    },
+    "header": {
+      "title": "Pyth Price Monitor",
+      "balance": "Баланс",
+      "wallet": "Кошелек"
+    },
+    "wallet": {
+      "connect": "Подключить кошелек",
+      "disconnect": "Отключить кошелек",
+      "connected": "Подключен",
+      "notConnected": "Не подключен",
+      "description": "Мониторинг цен в реальном времени через Solana",
+      "supportedWallets": "Поддерживаемые кошельки",
+      "features": "Возможности",
+      "featureList": {
+        "monitoring": "Мониторинг цен BTC, ETH, SOL, USDC",
+        "alerts": "Настройка алертов",
+        "realData": "Реальные данные от Pyth Network",
+        "security": "Безопасность Solana блокчейна"
+      },
+      "footer": "Работает на Solana Devnet • Anchor Framework 0.31.1",
+      "hideInstructions": "Скрыть инструкции",
+      "howToInstall": "Как установить кошелек?",
+      "stepByStep": "Пошаговая инструкция",
+      "steps": {
+        "selectWallet": "Выберите кошелек из списка ниже",
+        "visitWebsite": "Перейдите на официальный сайт кошелька",
+        "installExtension": "Установите расширение для браузера",
+        "createOrImport": "Создайте новый кошелек или импортируйте существующий",
+        "switchToDevnet": "Переключитесь на Solana Devnet",
+        "returnAndConnect": "Вернитесь на эту страницу и нажмите \"Подключить кошелек\""
+      },
+      "walletDescriptions": {
+        "phantom": "Самый популярный Solana кошелек",
+        "solflare": "Быстрый и безопасный кошелек",
+        "backpack": "Кошелек для разработчиков",
+        "glow": "Простой и элегантный кошелек"
+      },
+      "important": "Важно",
+      "devnetWarning": "Убедитесь, что ваш кошелек настроен на Solana Devnet для тестирования.",
+      "instructions": {
+        "title": "Инструкции по подключению кошелька",
+        "step1": "Установите кошелек Solana (Phantom, Solflare или другой)",
+        "step2": "Нажмите кнопку 'Подключить кошелек'",
+        "step3": "Подтвердите подключение в вашем кошельке",
+        "step4": "Готово! Теперь вы можете использовать приложение"
+      }
+    },
+    "monitor": {
+      "title": "Управление монитором для {{assetName}}",
+      "configure": "Настроить монитор",
+      "changeSettings": "Изменить настройки",
+      "toggleStatus": "Переключить статус",
+      "create": "Создать монитор",
+      "update": "Обновить настройки",
+      "creating": "Создание...",
+      "updating": "Обновление...",
+      "active": "Активен",
+      "inactive": "Неактивен",
+      "status": "Статус",
+      "address": "Адрес монитора",
+      "monitorActive": "Монитор активен"
+    },
+    "assets": {
+      "selectAsset": "Выберите актив для мониторинга",
+      "selectedAsset": "Выбранный актив",
+      "name": "Название",
+      "symbol": "Символ",
+      "pythFeedId": "Pyth Feed ID",
+      "decimals": "Точность",
+      "decimalsUnit": "знаков",
+      "solana": "Solana",
+      "bitcoin": "Bitcoin",
+      "ethereum": "Ethereum",
+      "usdCoin": "USD Coin",
+      "binanceCoin": "Binance Coin",
+      "ripple": "Ripple",
+      "cardano": "Cardano",
+      "dogecoin": "Dogecoin",
+      "polygon": "Polygon",
+      "polkadot": "Polkadot",
+      "litecoin": "Litecoin",
+      "avalanche": "Avalanche",
+      "chainlink": "Chainlink",
+      "uniswap": "Uniswap",
+      "cosmos": "Cosmos",
+      "ethereumClassic": "Ethereum Classic",
+      "filecoin": "Filecoin",
+      "nearProtocol": "NEAR Protocol",
+      "algorand": "Algorand",
+      "veChain": "VeChain",
+      "description": "{{symbol}} - {{description}}"
+    },
+    "thresholds": {
+      "title": "Настройка пороговых значений",
+      "high": "Верхний порог",
+      "low": "Нижний порог",
+      "enterHighThreshold": "Введите верхний порог",
+      "enterLowThreshold": "Введите нижний порог",
+      "highDescription": "Алерт сработает, когда цена превысит это значение",
+      "lowDescription": "Алерт сработает, когда цена упадет ниже этого значения",
+      "currentSettings": "Текущие настройки",
+      "notSet": "Не установлен",
+      "applySettings": "Применить настройки",
+      "errors": {
+        "highAboveLow": "Верхний порог должен быть выше нижнего",
+        "lowBelowHigh": "Нижний порог должен быть ниже верхнего",
+        "highPositive": "Верхний порог должен быть положительным",
+        "lowPositive": "Нижний порог должен быть положительным"
+      },
+      "info": {
+        "title": "Информация о порогах",
+        "setThresholds": "Установите пороги для автоматических алертов при изменении цен",
+        "leaveEmpty": "Оставьте поле пустым, если не хотите получать алерты по этому порогу",
+        "canChange": "Пороги можно изменить в любое время"
+      }
+    },
+    "price": {
+      "currentPrice": "Текущая цена",
+      "priceChange": "Изменение цены",
+      "lastUpdate": "Последнее обновление",
+      "noData": "Нет данных о цене",
+      "fetching": "Получение данных...",
+      "selectAsset": "Выберите актив",
+      "selectAssetDescription": "Для отображения информации о ценах выберите актив выше",
+      "loadingData": "Загрузка данных...",
+      "loadingDescription": "Получаем актуальную информацию о ценах",
+      "noDataDescription": "Информация о ценах для {{assetName}} пока недоступна",
+      "monitor": "Price Monitor",
+      "change24h": "24ч изменение",
+      "price": "Цена",
+      "confidence": "Доверие",
+      "updated": "Обновлено",
+      "decimals": "Точность",
+      "decimalsUnit": "знаков",
+      "lastUpdate": "Последнее обновление",
+      "dataUpToDate": "Данные актуальны"
+    },
+    "monitors": {
+      "existingMonitors": "Существующие мониторы",
+      "noMonitors": "Нет активных мониторов",
+      "createFirst": "Создайте первый монитор для отслеживания цен",
+      "yourMonitors": "Ваши мониторы цен",
+      "monitorInfo": "Информация о мониторе",
+      "asset": "Актив",
+      "thresholds": "Пороги",
+      "actions": "Действия",
+      "disable": "Отключить",
+      "enable": "Включить",
+      "delete": "Удалить",
+      "confirmDelete": "Вы уверены, что хотите удалить монитор для {{asset}}?",
+      "clickForDetails": "Нажмите на монитор для просмотра деталей и изменения настроек"
+    },
+    "info": {
+      "aboutProject": "О проекте",
+      "technologies": "Технологии",
+      "features": "Возможности",
+      "techList": {
+        "solana": "Solana Blockchain",
+        "anchor": "Anchor Framework 0.31.1",
+        "pyth": "Pyth Network Oracle",
+        "react": "React + TypeScript"
+      },
+      "featureList": {
+        "realtime": "Мониторинг цен в реальном времени",
+        "alerts": "Настройка алертов",
+        "pdas": "Использование PDAs",
+        "integration": "Интеграция с Pyth Network"
+      }
+    },
+    "errors": {
+      "general": "Произошла ошибка",
+      "network": "Ошибка сети",
+      "wallet": "Ошибка кошелька",
+      "transaction": "Ошибка транзакции",
+      "insufficientBalance": "Недостаточно средств",
+      "unknown": "Неизвестная ошибка"
+    },
+    "success": {
+      "monitorCreated": "Монитор успешно создан",
+      "monitorUpdated": "Монитор успешно обновлен",
+      "monitorToggled": "Статус монитора изменен",
+      "monitorDisabled": "Монитор успешно отключен",
+      "monitorEnabled": "Монитор успешно включен",
+      "settingsSaved": "Настройки сохранены"
+    }
+  }
+}

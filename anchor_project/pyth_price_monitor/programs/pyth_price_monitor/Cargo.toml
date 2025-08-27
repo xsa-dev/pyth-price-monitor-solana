@@ -1,0 +1,21 @@
+[package]
+name = "pyth_price_monitor"
+version = "0.1.0"
+description = "Pyth Price Monitor - On-chain price monitoring using Pyth Network"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "pyth_price_monitor"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = "0.31.1"
+

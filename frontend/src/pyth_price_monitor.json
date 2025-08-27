@@ -1,0 +1,635 @@
+{
+  "address": "7uofSN9N1BD9G4hAeYNtVDztuSAqqAYspp5B3Jp75cVM",
+  "metadata": {
+    "name": "pyth_price_monitor",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Pyth Price Monitor - On-chain price monitoring using Pyth Network"
+  },
+  "instructions": [
+    {
+      "name": "check_monitor_exists",
+      "docs": [
+        "Check if a monitor exists for a specific asset and owner"
+      ],
+      "discriminator": [
+        243,
+        8,
+        148,
+        50,
+        115,
+        86,
+        175,
+        236
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "arg",
+                "path": "asset_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "signer": true,
+          "relations": [
+            "monitor"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "asset_symbol",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "close_monitor",
+      "docs": [
+        "Close and remove a price monitor"
+      ],
+      "discriminator": [
+        205,
+        109,
+        190,
+        128,
+        7,
+        223,
+        200,
+        70
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "arg",
+                "path": "asset_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "monitor"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "asset_symbol",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "get_monitor_info",
+      "docs": [
+        "Get monitor info for a specific asset"
+      ],
+      "discriminator": [
+        65,
+        14,
+        90,
+        227,
+        65,
+        229,
+        143,
+        24
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "arg",
+                "path": "asset_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "signer": true,
+          "relations": [
+            "monitor"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "asset_symbol",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "get_price_data",
+      "docs": [
+        "Get current price data for a specific asset"
+      ],
+      "discriminator": [
+        213,
+        116,
+        165,
+        253,
+        134,
+        95,
+        60,
+        44
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "account",
+                "path": "monitor.asset_symbol",
+                "account": "PriceMonitor"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "signer": true,
+          "relations": [
+            "monitor"
+          ]
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "initialize_monitor",
+      "docs": [
+        "Initialize a new price monitor for a specific asset"
+      ],
+      "discriminator": [
+        154,
+        39,
+        147,
+        107,
+        185,
+        146,
+        157,
+        35
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "arg",
+                "path": "asset_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "asset_symbol",
+          "type": "string"
+        },
+        {
+          "name": "alert_threshold_high",
+          "type": {
+            "option": "f64"
+          }
+        },
+        {
+          "name": "alert_threshold_low",
+          "type": {
+            "option": "f64"
+          }
+        }
+      ]
+    },
+    {
+      "name": "set_alert_thresholds",
+      "docs": [
+        "Set alert thresholds for the monitor"
+      ],
+      "discriminator": [
+        198,
+        118,
+        166,
+        18,
+        25,
+        235,
+        114,
+        239
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "account",
+                "path": "monitor.asset_symbol",
+                "account": "PriceMonitor"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "signer": true,
+          "relations": [
+            "monitor"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "threshold_high",
+          "type": {
+            "option": "f64"
+          }
+        },
+        {
+          "name": "threshold_low",
+          "type": {
+            "option": "f64"
+          }
+        }
+      ]
+    },
+    {
+      "name": "toggle_monitor",
+      "docs": [
+        "Toggle monitor active status"
+      ],
+      "discriminator": [
+        132,
+        219,
+        151,
+        220,
+        38,
+        177,
+        1,
+        236
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "account",
+                "path": "monitor.asset_symbol",
+                "account": "PriceMonitor"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "signer": true,
+          "relations": [
+            "monitor"
+          ]
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "update_price",
+      "docs": [
+        "Update price monitor with manual price data"
+      ],
+      "discriminator": [
+        61,
+        34,
+        117,
+        155,
+        75,
+        34,
+        123,
+        208
+      ],
+      "accounts": [
+        {
+          "name": "monitor",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  105,
+                  99,
+                  101,
+                  95,
+                  109,
+                  111,
+                  110,
+                  105,
+                  116,
+                  111,
+                  114
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "owner"
+              },
+              {
+                "kind": "account",
+                "path": "monitor.asset_symbol",
+                "account": "PriceMonitor"
+              }
+            ]
+          }
+        },
+        {
+          "name": "owner",
+          "signer": true,
+          "relations": [
+            "monitor"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "new_price",
+          "type": "i64"
+        },
+        {
+          "name": "confidence",
+          "type": "u64"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "PriceMonitor",
+      "discriminator": [
+        120,
+        218,
+        183,
+        198,
+        214,
+        120,
+        105,
+        44
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "AssetMismatch",
+      "msg": "Asset symbol mismatch"
+    },
+    {
+      "code": 6001,
+      "name": "Unauthorized",
+      "msg": "Unauthorized operation"
+    },
+    {
+      "code": 6002,
+      "name": "InvalidPriceData",
+      "msg": "Invalid price data"
+    }
+  ],
+  "types": [
+    {
+      "name": "PriceMonitor",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "asset_symbol",
+            "type": "string"
+          },
+          {
+            "name": "alert_threshold_high",
+            "type": {
+              "option": "i64"
+            }
+          },
+          {
+            "name": "alert_threshold_low",
+            "type": {
+              "option": "i64"
+            }
+          },
+          {
+            "name": "is_active",
+            "type": "bool"
+          },
+          {
+            "name": "created_at",
+            "type": "i64"
+          },
+          {
+            "name": "last_updated",
+            "type": "i64"
+          },
+          {
+            "name": "current_price",
+            "type": "i64"
+          },
+          {
+            "name": "price_change_24h",
+            "type": "i64"
+          },
+          {
+            "name": "total_alerts",
+            "type": "u32"
+          }
+        ]
+      }
+    }
+  ]
+}
